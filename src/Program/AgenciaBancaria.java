@@ -13,11 +13,10 @@ public class AgenciaBancaria {
   }
 
   public static void operacoes() {
-    System.out.println("------------------------------------------------------");
-    System.out.println("--------------Bem vindo a nossa Agência---------------");
-    System.out.println("------------------------------------------------------");
-    System.out.println("***** Selecione uma operação que deseja realizar *****");
-    System.out.println("------------------------------------------------------");
+    System.out.println("---------------------------------------");
+    System.out.println("       Bem vindo a nossa Agência       ");
+    System.out.println("---------------------------------------");
+    System.out.println("\nSelecione a operação desejada:\n");
     System.out.println("|   Opção 1 - Criar conta   |");
     System.out.println("|   Opção 2 - Depositar     |");
     System.out.println("|   Opção 3 - Sacar         |");
@@ -95,7 +94,6 @@ public class AgenciaBancaria {
       System.out.println("Digite o valor de depósito: ");
       Double valorDeposito = input.nextDouble();
       conta.depositar(valorDeposito);
-      System.out.println("Depósito realizado com sucesso!");
     } else {
       System.out.println("Conta não encontrada!");
     }
